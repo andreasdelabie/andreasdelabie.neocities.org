@@ -1,6 +1,6 @@
 ---
 title: Inspiratie
-date: 2026-09-20T14:08:00
+date: 2026-11-27T12:15:00
 tags: []
 discussion: true
 ---
@@ -32,6 +32,7 @@ discussion: true
 - [Daniel Norgren](https://music.youtube.com/channel/UC_ZkzFjAiYRV9nz-6QbEFFw) — Heeft veel muziek gemaakt uit '[De acht bergen](https://www.imdb.com/title/tt14641542/)'
 - [Stikstof](https://music.youtube.com/channel/UCAOyd099Cv_zUZTvXa6UDGg) — Belgische Hip-Hop grondleggers uit Brussel
 - [Mr. Robot Vol.1 (2016, Mac Quayle)](https://music.youtube.com/playlist?list=OLAK5uy_nrDWxQvT79pIzF1seDQqrX1-x_74OJ-QU) — Laat mij een hacker voelen wanneer ik programmeer XD
+- [The Ballet Girl (2022, Aden Foyer)](https://www.youtube.com/watch?v=EzQ-KpvHm60) — Zotte comeback van de man die me inspireerde te starten met het maken van muziek, en nu nog steeds inspireert met deze fantastische muziekvideo
 
 ---
 

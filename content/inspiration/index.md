@@ -1,6 +1,6 @@
 ---
 title: Inspiration
-date: 2026-09-20T14:08:00
+date: 2026-11-27T12:15:00
 tags: []
 discussion: true
 ---
@@ -32,6 +32,7 @@ discussion: true
 - [Daniel Norgren](https://music.youtube.com/channel/UC_ZkzFjAiYRV9nz-6QbEFFw) — Made a lot of music used in '[The Eight Mountains](https://www.imdb.com/title/tt14641542/)'
 - [Stikstof](https://music.youtube.com/channel/UCAOyd099Cv_zUZTvXa6UDGg) — Groundbreaking Hip-Hop group from Brussels (Belgium)
 - [Mr. Robot Vol.1 (2016, Mac Quayle)](https://music.youtube.com/playlist?list=OLAK5uy_nrDWxQvT79pIzF1seDQqrX1-x_74OJ-QU) — Makes me feel like a hacker when I'm programming XD
+- [The Ballet Girl (2022, Aden Foyer)](https://www.youtube.com/watch?v=EzQ-KpvHm60) — Insane comeback from the guy who inspired me to start making music, and now still inspires me with this amazing music video
 
 ---
 
